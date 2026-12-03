@@ -1,4 +1,5 @@
 import { useEffect, useState, type ComponentType } from 'react'
+import { Analytics } from '@vercel/analytics/react'
 import { HOW_TO_SECTIONS } from './howTo/sections'
 import { challengeFor, dateKey, type DailyChallenge } from './quizzes/dailyChallenge'
 import { PracticeRun } from './quizzes/practiceRun'
@@ -234,6 +235,7 @@ export default function App() {
           <RankTheHandsQuiz />
         </>
       )}
+      <Analytics />
     </main>
   )
 }
